@@ -1,0 +1,1 @@
+<article class="journal-card journal-page-item"><p class="journal-meta">{{ include.post.date | date: "%B %d, %Y" }}</p><h2><a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a></h2><p>{{ include.post.excerpt | strip_html | truncate: 220 }}</p><a href="{{ include.post.url | relative_url }}">Read entry</a></article>

@@ -1,0 +1,14 @@
+title: "Aifric's Notebook"
+description: "A little corner for creative writing."
+url: "https://mechmadhog.github.io"
+baseurl: "/aifricsnotebook"
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+permalink: /blog/:title/
+defaults:
+  - scope: { path: "", type: "posts" }
+    values:
+      layout: post
+exclude: [Gemfile, Gemfile.lock, README.md, POST-TEMPLATE.md]
