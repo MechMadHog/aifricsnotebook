@@ -1,1 +1,10 @@
-<header class="site-header"><a class="brand" href="{{ '/' | relative_url }}">Aifric’s Notebook</a><nav aria-label="Main navigation"><a href="{{ '/' | relative_url }}">Home</a><a href="{{ '/journal/' | relative_url }}">Journal</a><a href="{{ '/categories/' | relative_url }}">Categories</a><a href="{{ '/tags/' | relative_url }}">Tags</a></nav></header>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="banner"><img class="banner-art" src="{{ '/assets/images/writer-banner.webp' | relative_url }}" alt="Illustrated writer at a cosy desk with a sleeping calico cat"><a class="brand" href="{{ '/' | relative_url }}" aria-label="Aifric’s Notebook home"><img src="{{ '/assets/images/wordmark.webp' | relative_url }}" alt="Aifric’s Notebook"><span>Writing · Ideas · Creativity</span></a></div>
+  <nav class="site-nav" aria-label="Main navigation"><div class="nav-inner">
+  <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>🏠 Home</a>
+  <a href="{{ '/journal/' | relative_url }}" {% if page.url contains '/journal/' or page.url contains '/blog/' %}aria-current="page"{% endif %}>📖 Blog</a>
+  <a href="{{ '/resources/' | relative_url }}" {% if page.url contains '/resources/' %}aria-current="page"{% endif %}>💻 Resources</a>
+  <a class="search-link" href="{{ '/search/' | relative_url }}" {% if page.url contains '/search/' %}aria-current="page"{% endif %}>🔍 <span>Search</span></a>
+  </div></nav>
+</header>

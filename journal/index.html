@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Journal
+title: Blog
 ---
-<section class="journal-page"><h1>Journal</h1><p>A place for stories and ideas.</p><div id="journal-list">{% for post in site.posts %}{% include post_card.html post=post %}{% endfor %}</div><nav aria-label="Journal pages" id="journal-pagination"></nav></section>
+<section class="journal-page"><h1>The Blog</h1><p>A place for stories and ideas.</p><div id="journal-list">{% for post in site.posts %}{% include post_card.html post=post %}{% endfor %}</div><nav aria-label="Journal pages" id="journal-pagination"></nav></section>
 <script>
   document.addEventListener("DOMContentLoaded", function () {
     const itemsPerPage = 5;

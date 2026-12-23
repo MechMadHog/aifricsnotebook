@@ -1,4 +1,2 @@
 # Aifric’s Notebook
-Initial Jekyll scaffold adapted from the supplied website. Handbook and wallpapers pending. No original personal assets or Git history included.
-
-Local preview: `bundle install` then `bundle exec jekyll serve`. GitHub Pages: deploy from main, root. For a future user site change url and baseurl in _config.yml. Review content before publishing.
+Deploy from main / root on GitHub Pages. No local build required. Extract this archive into the existing clone, retaining .git. Commit and push. Blog listing stays at /journal/ to preserve links; individual posts remain /blog/:title/. Search uses a local Jekyll-generated index. Images are cropped from the approved design mock-up; original photos are not included. Resources are provisional until the handbook arrives. For a future user site update url and baseurl in _config.yml. Review public content before pushing.
