@@ -1,2 +1,39 @@
-# Aifric’s Notebook
-Deploy from main / root on GitHub Pages. No local build required. Extract this archive into the existing clone, retaining .git. Commit and push. Blog listing stays at /journal/ to preserve links; individual posts remain /blog/:title/. Search uses a local Jekyll-generated index. Images are cropped from the approved design mock-up; original photos are not included. Resources are provisional until the handbook arrives. For a future user site update url and baseurl in _config.yml. Review public content before pushing.
+# Aifric's Notebook
+
+*A little corner of the internet for stories, ideas and imagination.*
+
+Aifric's Notebook is a personal website and creative writing blog, designed to provide a welcoming space for storytelling, self-expression and creative exploration.
+
+As Aifric's first website, it is designed to grow alongside her interests, providing a place to share her writing, explore new ideas and gradually develop her digital skills.
+
+## Features
+
+- Personal blog for stories, creative writing and reviews.
+- Custom illustrations, branding and responsive design.
+- Beginner-friendly MacBook handbook.
+- Curated software and creative resources.
+- Step-by-step guide to writing and publishing with Obsidian.
+- Search, categories and tags.
+- Downloadable guides and wallpapers.
+
+## Built With
+
+- Jekyll
+- Markdown
+- Liquid
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
+
+## Live Website
+
+[Aifric's Notebook](https://mechmadhog.github.io/aifricsnotebook/)
+
+## Development
+
+Designed and developed by [MechMadHog](https://mechmadhog.com/).
+
+---
+
+*A place for stories. A space to create. A notebook of possibilities.*
